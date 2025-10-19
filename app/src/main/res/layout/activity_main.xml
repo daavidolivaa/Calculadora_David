@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/btnMul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#828282"
+        android:text="@string/Multiplicar"
+        app:layout_constraintEnd_toEndOf="@+id/btnResta"
+        app:layout_constraintTop_toBottomOf="@+id/btnResta"
+        tools:ignore="MissingConstraints"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btnLimpiar"
+        android:layout_width="92dp"
+        android:layout_height="49dp"
+        android:backgroundTint="#64AEDB"
+        android:text="@string/Limpiar"
+        app:layout_constraintEnd_toEndOf="@+id/btnDiv"
+        app:layout_constraintTop_toBottomOf="@+id/btnDiv"
+        tools:ignore="MissingConstraints"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btn9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Numero9"
+        app:layout_constraintStart_toStartOf="@+id/btn6"
+        app:layout_constraintTop_toBottomOf="@+id/btn6"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btn0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Numero0"
+        app:layout_constraintStart_toStartOf="@+id/btn8"
+        app:layout_constraintTop_toBottomOf="@+id/btn8"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btn6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Numero6"
+        app:layout_constraintStart_toStartOf="@+id/btn3"
+        app:layout_constraintTop_toBottomOf="@+id/btn3"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btn7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Numero7"
+        app:layout_constraintStart_toStartOf="@+id/btn4"
+        app:layout_constraintTop_toBottomOf="@+id/btn4"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <EditText
+        android:id="@+id/tvNumeros"
+        android:layout_width="379dp"
+        android:layout_height="60dp"
+        android:focusable="false"
+        android:gravity="end|center_vertical"
+        android:inputType="numberDecimal"
+        android:text="0"
+        android:textSize="30sp"
+        tools:layout_editor_absoluteX="16dp"
+        tools:layout_editor_absoluteY="45dp"
+        tools:ignore="MissingConstraints" />
+
+    <Button
+        android:id="@+id/btnDiv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#828282"
+        android:text="@string/Dividir"
+        app:layout_constraintEnd_toEndOf="@+id/btnMul"
+        app:layout_constraintTop_toBottomOf="@+id/btnMul"
+        tools:ignore="MissingConstraints"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btn3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="12dp"
+        android:text="@string/Numero3"
+        app:layout_constraintEnd_toStartOf="@+id/btnSuma"
+        app:layout_constraintTop_toBottomOf="@+id/tvNumeros"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btnComa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Coma"
+        app:layout_constraintStart_toStartOf="@+id/btn7"
+        app:layout_constraintTop_toBottomOf="@+id/btn7"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btn2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="12dp"
+        android:text="@string/Numero2"
+        app:layout_constraintEnd_toStartOf="@+id/btn3"
+        app:layout_constraintTop_toBottomOf="@+id/tvNumeros"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btn5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Numero5"
+        app:layout_constraintStart_toStartOf="@+id/btn2"
+        app:layout_constraintTop_toBottomOf="@+id/btn2"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btn8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#d3d3d3"
+        android:text="@string/Numero8"
+        android:textColor="#000000"
+        app:layout_constraintStart_toStartOf="@+id/btn5"
+        app:layout_constraintTop_toBottomOf="@+id/btn5"
+        tools:ignore="MissingConstraints" />
+
+    <Button
+        android:id="@+id/btnIgual"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:backgroundTint="#69DB49"
+        android:text="@string/Igual"
+        app:layout_constraintStart_toStartOf="@+id/btn9"
+        app:layout_constraintTop_toBottomOf="@+id/btn9"
+        tools:ignore="MissingConstraints"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btn4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/Numero4"
+        app:layout_constraintStart_toStartOf="@+id/btn1"
+        app:layout_constraintTop_toBottomOf="@+id/btn1"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btnSuma"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:backgroundTint="#828282"
+        android:text="@string/Suma"
+        app:layout_constraintTop_toBottomOf="@+id/tvNumeros"
+        tools:ignore="MissingConstraints"
+        tools:layout_editor_absoluteX="312dp"
+        android:textColor="#FFFFFF" />
+
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="12dp"
+        android:text="@string/Numero1"
+        app:layout_constraintEnd_toStartOf="@+id/btn2"
+        app:layout_constraintTop_toBottomOf="@+id/tvNumeros"
+        tools:ignore="MissingConstraints"
+        android:backgroundTint="#d3d3d3"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btnResta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#828282"
+        android:text="@string/Resta"
+        app:layout_constraintEnd_toEndOf="@+id/btnSuma"
+        app:layout_constraintTop_toBottomOf="@+id/btnSuma"
+        tools:ignore="MissingConstraints"
+        android:textColor="#FFFFFF" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

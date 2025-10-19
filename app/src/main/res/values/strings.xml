@@ -1,0 +1,20 @@
+<resources>
+    <string name="Numero0">0</string>
+    <string name="Numero1">1</string>
+    <string name="Numero2">2</string>
+    <string name="Numero3">3</string>
+    <string name="Numero4">4</string>
+    <string name="Numero5">5</string>
+    <string name="Numero6">6</string>
+    <string name="Numero7">7</string>
+    <string name="Numero8">8</string>
+    <string name="Numero9">9</string>
+    <string name="Suma">+</string>
+    <string name="Resta">-</string>
+    <string name="Multiplicar">*</string>
+    <string name="Dividir">/</string>
+    <string name="Coma">.</string>
+    <string name="Igual">=</string>
+    <string name="Limpiar">CLEAR</string>
+    <string name="Numeros">numberDecimal</string>
+</resources>
